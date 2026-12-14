@@ -1,0 +1,202 @@
+{
+  "format": "xtapp-studio-project-archive",
+  "version": 1,
+  "project": {
+    "sourceProjectId": "b762afc9-f777-4d08-b3e2-800290d952e6",
+    "name": "按键探针",
+    "device": "x4_pro",
+    "manifest": {
+      "app_id": "keyboard_probe",
+      "display_name": "按键探针",
+      "display_names": {
+        "zh": "按键探针",
+        "en": "Key Probe"
+      },
+      "version": "0.1.1",
+      "api": "2.26",
+      "entry": "index.lua",
+      "display": {
+        "orientation": "system"
+      },
+      "author": "Mark",
+      "description": "外接键盘/翻页器/触摸的按键探针：实时显示可用的键、ctx.input.keys、每条事件的 source、code、text、mods 与 phase，用来验证蓝牙键盘和磁吸口是否把按键送进了应用。",
+      "app_icon_s": "app_icon_s",
+      "preload_assets": [
+        "app_icon_s",
+        "app_icon_l"
+      ],
+      "app_icon_l": "app_icon_l"
+    },
+    "assetRefs": {
+      "app_icon_s": {
+        "key": "app_icon_s",
+        "width": 88,
+        "height": 88,
+        "bpp": 1,
+        "contentHash": "95a492835f4f144bc34a0d56ab7d3f30b4300ad233c912d8483ee3172533abd6",
+        "rawMime": "image/png",
+        "originalFileName": "app_icon_s.png",
+        "process": {
+          "scaleW": 88,
+          "scaleH": 88,
+          "bwEnabled": true,
+          "ditherAlgorithm": "threshold",
+          "ditherStrength": 0.65,
+          "threshold": 128,
+          "brightness": 0,
+          "contrast": 0,
+          "gamma": 1,
+          "flipX": false,
+          "flipY": false,
+          "rotation": 0,
+          "crop": {
+            "aspect": "device",
+            "zoom": 1,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "matteMode": "rectangle",
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          }
+        },
+        "origin": "uploaded",
+        "updatedAt": 1797232688967
+      },
+      "app_icon_l": {
+        "key": "app_icon_l",
+        "width": 200,
+        "height": 150,
+        "bpp": 1,
+        "contentHash": "ec6e0e5022d66655360669460946fe8b1f4851906f9f4361636804b1f362d2bd",
+        "rawMime": "image/png",
+        "originalFileName": "app_icon_l.png",
+        "process": {
+          "scaleW": 200,
+          "scaleH": 150,
+          "bwEnabled": true,
+          "ditherAlgorithm": "threshold",
+          "ditherStrength": 0.65,
+          "threshold": 128,
+          "brightness": 0,
+          "contrast": 0,
+          "gamma": 1,
+          "flipX": false,
+          "flipY": false,
+          "rotation": 0,
+          "crop": {
+            "aspect": "device",
+            "zoom": 1,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "matteMode": "rectangle",
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          }
+        },
+        "origin": "uploaded",
+        "updatedAt": 1797232689265
+      }
+    },
+    "folders": [],
+    "presentation": {
+      "storeCover": null
+    }
+  },
+  "sourceFiles": [
+    "index.lua",
+    "lang/en.tsv",
+    "lang/zh.tsv",
+    "manifest.json"
+  ],
+  "assets": [
+    {
+      "key": "app_icon_l",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "ec6e0e5022d66655360669460946fe8b1f4851906f9f4361636804b1f362d2bd",
+      "process": {
+        "scaleW": 200,
+        "scaleH": 150,
+        "bwEnabled": true,
+        "ditherAlgorithm": "threshold",
+        "ditherStrength": 0.65,
+        "threshold": 128,
+        "brightness": 0,
+        "contrast": 0,
+        "gamma": 1,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "crop": {
+          "aspect": "device",
+          "zoom": 1,
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        "matteMode": "rectangle",
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        }
+      },
+      "xicPath": "assets/xic/app_icon_l.xic",
+      "rawPath": "assets/raw/app_icon_l.png",
+      "rawType": "image/png",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s",
+      "width": 88,
+      "height": 88,
+      "bpp": 1,
+      "contentHash": "95a492835f4f144bc34a0d56ab7d3f30b4300ad233c912d8483ee3172533abd6",
+      "process": {
+        "scaleW": 88,
+        "scaleH": 88,
+        "bwEnabled": true,
+        "ditherAlgorithm": "threshold",
+        "ditherStrength": 0.65,
+        "threshold": 128,
+        "brightness": 0,
+        "contrast": 0,
+        "gamma": 1,
+        "flipX": false,
+        "flipY": false,
+        "rotation": 0,
+        "crop": {
+          "aspect": "device",
+          "zoom": 1,
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        "matteMode": "rectangle",
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        }
+      },
+      "xicPath": "assets/xic/app_icon_s.xic",
+      "rawPath": "assets/raw/app_icon_s.png",
+      "rawType": "image/png",
+      "xicType": "application/x-xic"
+    }
+  ],
+  "exportedAt": "2026-12-14T07:18:14.164Z"
+}

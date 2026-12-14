@@ -1,0 +1,26 @@
+app.title	Key Probe
+note.idle	Listening off: tap Listen to take over the keyboard
+note.on	Listening on: every key arrives as kbd
+note.no_listen	This firmware cannot open keyboard listening; only device keys and touch arrive
+note.fail	Could not start listening: {err}
+caption.keys	Filled = device has this key
+info.device	Touch {touch}  keyboard {kbd_h} px  {n} events
+info.api	BLE {ble}  API 2.{minor}  listening {listen}
+state.on	on
+state.off	off
+yes	yes
+no	no
+probe.got	{n} keyboard events received
+probe.none	No keyboard events yet (kbd)
+btn.listen	Listen
+btn.stop	Stop
+btn.clear	Clear
+hint.ok	Press OK to toggle listening, {n} events
+log.empty	Waiting for input...
+footer.hint	A kbd line means the keyboard is connected; none means it is not.
+key.back	Back
+key.ok	OK
+key.left	Left
+key.right	Right
+key.up	Up
+key.down	Down

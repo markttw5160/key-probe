@@ -1,0 +1,26 @@
+app.title	按键探针
+note.idle	监听未开：点「打开监听」接管键盘
+note.on	监听已开：每个键都以 kbd 送进来
+note.no_listen	这台设备的固件不支持打开键盘监听，只能看到设备按键和触摸
+note.fail	打开监听失败：{err}
+caption.keys	实心 = 设备自带这个键
+info.device	触摸 {touch}  停靠键盘高 {kbd_h}  共 {n} 条事件
+info.api	BLE {ble}  API 2.{minor}  监听 {listen}
+state.on	开
+state.off	关
+yes	有
+no	无
+probe.got	已收到 {n} 条键盘事件
+probe.none	还没收到键盘事件（kbd）
+btn.listen	打开监听
+btn.stop	关闭监听
+btn.clear	清空记录
+hint.ok	按「确定」键切换监听，共 {n} 条事件
+log.empty	等待输入…
+footer.hint	出现 kbd 行 = 键盘已接通，没有就是没接通。
+key.back	返回
+key.ok	确定
+key.left	左
+key.right	右
+key.up	上
+key.down	下

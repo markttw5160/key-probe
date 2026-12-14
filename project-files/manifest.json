@@ -1,0 +1,22 @@
+{
+  "app_id": "keyboard_probe",
+  "display_name": "按键探针",
+  "display_names": {
+    "zh": "按键探针",
+    "en": "Key Probe"
+  },
+  "version": "0.1.1",
+  "api": "2.26",
+  "entry": "index.lua",
+  "display": {
+    "orientation": "system"
+  },
+  "author": "Mark",
+  "description": "外接键盘/翻页器/触摸的按键探针：实时显示可用的键、ctx.input.keys、每条事件的 source、code、text、mods 与 phase，用来验证蓝牙键盘和磁吸口是否把按键送进了应用。",
+  "app_icon_s": "app_icon_s",
+  "preload_assets": [
+    "app_icon_s",
+    "app_icon_l"
+  ],
+  "app_icon_l": "app_icon_l"
+}
